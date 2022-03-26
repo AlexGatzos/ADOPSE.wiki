@@ -3,7 +3,7 @@
 * [Γιώργος Τσουρδιού](https://github.com/GiorgosTs19)
 * [Αλέξανδρος Γκατζόπουλος](https://github.com/AlexGatzos)
 * [Δημήτρης Τσιούμας](https://github.com/TDimitris)
-* Κωνσταντίνος Κατσαμάγκας
+* [Κωνσταντίνος Κατσαμάγκας](https://github.com/dnocc)
 
 ## Δραστηριότητες
 * Συζήτηση ιδεών
