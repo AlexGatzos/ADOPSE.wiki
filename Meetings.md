@@ -16,10 +16,24 @@
 ## Συμμετέχοντες
 * [Γιώργος Τσουρδιού](https://github.com/GiorgosTs19)
 * [Αλέξανδρος Γκατζόπουλος](https://github.com/AlexGatzos)
-* Νίκος Κορτέσης
+* [Νίκος Κορτέσης](https://github.com/nikoskortesis)
 * [Κωνσταντίνος Κατσαμάγκας](https://github.com/dnocc)
 
 ## Δραστηριότητες
 * Οριστικοποιήση των ρόλων
 * Πρότυπο Ιστοσελίδας
 * Functional Requirments.
+
+
+# Session 3: Πέμπτη  31/3/22
+## Συμμετέχοντες
+* [Γιώργος Τσουρδιού](https://github.com/GiorgosTs19)
+* [Αλέξανδρος Γκατζόπουλος](https://github.com/AlexGatzos)
+* [Δημήτρης Τσιούμας](https://github.com/TDimitris)
+* [Νίκος Κορτέσης](https://github.com/nikoskortesis)
+* [Κωνσταντίνος Κατσαμάγκας](https://github.com/dnocc)
+
+## Δραστηριότητες
+* Data Model
+
+
